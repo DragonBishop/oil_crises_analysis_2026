@@ -6,6 +6,8 @@
 
 ### Project Task
 
+Did countries more dependent on crude oil imports draw down their crude stocks faster during the 2026 Gulf supply disruption?
+
 ### Key Findings
 
 ### Top Three Recommendations
