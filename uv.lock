@@ -143,6 +143,36 @@ wheels = [
 ]
 
 [[package]]
+name = "hormuz-crude-drawdown"
+source = { editable = "." }
+dependencies = [
+    { name = "ipykernel" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "nbwipers" },
+    { name = "prek" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+]
+lint = [
+    { name = "ruff" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "ipykernel", specifier = ">=7.4.0" }]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "nbwipers", specifier = ">=0.7.2" },
+    { name = "prek", specifier = ">=0.5.10" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "pytest-cov", specifier = ">=7.1.0" },
+]
+lint = [{ name = "ruff", specifier = ">=0.17.4" }]
+
+[[package]]
 name = "iniconfig"
 version = "2.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -287,36 +317,6 @@ sdist = { url = "https://files.pythonhosted.org/packages/32/2c/70e3b6bb2189cfd26
 wheels = [
     { url = "https://files.pythonhosted.org/packages/09/ed/559d2915dce85794bc0c36064043da170da50cd98746dcbddd85d5932017/nest_asyncio2-1.7.4-py3-none-any.whl", hash = "sha256:86e77b52c3d1496b294af3c944b44213b9b82a12a5ee590c0acc4ca4692ef6c7", size = 8543, upload-time = "2026-10-07T22:31:49.245Z" },
 ]
-
-[[package]]
-name = "oil-crises-analysis-2026"
-source = { editable = "." }
-dependencies = [
-    { name = "ipykernel" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "nbwipers" },
-    { name = "prek" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-]
-lint = [
-    { name = "ruff" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "ipykernel", specifier = ">=7.4.0" }]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "nbwipers", specifier = ">=0.7.2" },
-    { name = "prek", specifier = ">=0.5.10" },
-    { name = "pytest", specifier = ">=9.2.0" },
-    { name = "pytest-cov", specifier = ">=7.1.0" },
-]
-lint = [{ name = "ruff", specifier = ">=0.17.4" }]
 
 [[package]]
 name = "packaging"

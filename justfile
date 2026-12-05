@@ -1,4 +1,4 @@
-module_name := "oil_crises_analysis_2026"
+module_name := "hormuz_crude_drawdown"
 
 # list commands
 default:
@@ -13,7 +13,7 @@ setup: install git-setup
 
 # run test coverage and create
 test-cov:
-  uv run pytest --cov=src/oil_crises_analysis_2026 --cov-report=lcov:lcov.info --cov-report=term-missing --cov-report html --cov-report xml
+  uv run pytest --cov=src/hormuz_crude_drawdown --cov-report=lcov:lcov.info --cov-report=term-missing --cov-report html --cov-report xml
 
 # update packages and uv lock file
 update:

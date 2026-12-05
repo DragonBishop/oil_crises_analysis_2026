@@ -21,7 +21,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number }}
-          RELEASE_FILES: '\.release-please-manifest\.json|CHANGELOG\.md|src/oil_crises_analysis_2026/__init__\.py'
+          RELEASE_FILES: '\.release-please-manifest\.json|CHANGELOG\.md|src/hormuz_crude_drawdown/__init__\.py'
         run: |
           other_files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --jq '.[].filename' | grep -v -x -E "$RELEASE_FILES" || true)
           echo "skip=$([ -z "$other_files" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
@@ -42,7 +42,7 @@ jobs:
       - name: unit tests
         run: |
           set -o pipefail && \
-          uv run pytest --cov=src/oil_crises_analysis_2026 --cov-report=term-missing:skip-covered --junitxml=pytest.xml \
+          uv run pytest --cov=src/hormuz_crude_drawdown --cov-report=term-missing:skip-covered --junitxml=pytest.xml \
           | tee pytest-coverage.txt
       - name: Pytest coverage comment
         uses: MishaKav/pytest-coverage-comment@9516bf7f32a9229cf18d5e1717ae387c7154f279 # v1.13.0

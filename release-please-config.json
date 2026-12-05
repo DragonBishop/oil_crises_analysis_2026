@@ -3,7 +3,7 @@
   "release-type": "python",
   "include-component-in-tag": false,
   "skip-changelog": true,
-  "extra-files": ["src/oil_crises_analysis_2026/__init__.py"],
+  "extra-files": ["src/hormuz_crude_drawdown/__init__.py"],
   "packages": {
     ".": {}
   }

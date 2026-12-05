@@ -1,5 +1,5 @@
 [project]
-name = "oil_crises_analysis_2026"
+name = "hormuz_crude_drawdown"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.15.2"
@@ -45,10 +45,10 @@ exclude_also = [
 ]
 
 [tool.hatch.version]
-path = "src/oil_crises_analysis_2026/__init__.py"
+path = "src/hormuz_crude_drawdown/__init__.py"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/oil_crises_analysis_2026"]
+packages = ["src/hormuz_crude_drawdown"]
 
 [tool.hatch.build.targets.sdist]
 exclude = [

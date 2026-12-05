@@ -1,4 +1,4 @@
-# Oil Crises Analysis 2026
+# Hormuz Crude Drawdown
 
 Brief description of the project, its purpose, and the main problem it solves.
 
@@ -40,7 +40,7 @@ Brief description of the project, its purpose, and the main problem it solves.
 │   ├── REPORT.md           # Full write-up: summary, methodology, findings
 │   └── cleaning_log.md     # Running log of data-cleaning decisions
 ├── src
-│   └── oil_crises_analysis_2026# Importable package, installed in editable mode by `uv sync`
+│   └── hormuz_crude_drawdown# Importable package, installed in editable mode by `uv sync`
 │       ├── __init__.py
 │       ├── data            # Scripts to fetch, clean, or generate data
 │       └── visualization   # Scripts to create exploratory and results-oriented visualizations
@@ -56,8 +56,8 @@ Brief description of the project, its purpose, and the main problem it solves.
 
 ```bash
 # Clone the repository
-git clone https://github.com/username/oil_crises_analysis_2026.git
-cd oil_crises_analysis_2026
+git clone https://github.com/username/hormuz_crude_drawdown.git
+cd hormuz_crude_drawdown
 ```
 
 ### Option 1: uv
@@ -90,11 +90,11 @@ poetry shell
 Start with `notebooks/data_processing_notebook.ipynb` to clean and validate the data, logging changes in `reports/cleaning_log.md` as you go.
 Move to `notebooks/data_analysis_notebook.ipynb` for exploratory analysis, then write up findings in `reports/REPORT.md`.
 
-The package lives under `src/oil_crises_analysis_2026/` using an src layout. Once you've run `uv sync`, it installs in editable mode, so it's importable from notebooks and scripts anywhere in the project without extra path setup.
+The package lives under `src/hormuz_crude_drawdown/` using an src layout. Once you've run `uv sync`, it installs in editable mode, so it's importable from notebooks and scripts anywhere in the project without extra path setup.
 
 ```bash
-# Example: run the data ingestion pipeline (add src/oil_crises_analysis_2026/data/make_dataset.py)
-uv run python -m oil_crises_analysis_2026.data.make_dataset
+# Example: run the data ingestion pipeline (add src/hormuz_crude_drawdown/data/make_dataset.py)
+uv run python -m hormuz_crude_drawdown.data.make_dataset
 ```
 
 ## Methodology
